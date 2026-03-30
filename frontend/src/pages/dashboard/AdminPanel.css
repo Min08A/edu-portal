@@ -1,0 +1,98 @@
+.admin-panel {
+    min-height: 500px;
+}
+
+.admin-panel h1 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.admin-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #eee;
+}
+
+.admin-tabs button {
+    padding: 10px 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: var(--gray-color);
+    transition: all 0.3s ease;
+}
+
+.admin-tabs button:hover {
+    color: var(--primary-color);
+}
+
+.admin-tabs button.active {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    margin-bottom: -2px;
+}
+
+.users-table {
+    overflow-x: auto;
+}
+
+.users-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.users-table th,
+.users-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.users-table th {
+    background-color: var(--light-color);
+    font-weight: 600;
+}
+
+.users-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+.btn-danger-small {
+    background-color: var(--danger-color);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.btn-danger-small:hover {
+    background-color: #dc2626;
+}
+
+.groups-list,
+.subjects-list {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.groups-list ul,
+.subjects-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.groups-list li,
+.subjects-list li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.groups-list li:last-child,
+.subjects-list li:last-child {
+    border-bottom: none;
+}

@@ -1,0 +1,94 @@
+.timetable-container {
+    min-height: 500px;
+}
+
+.timetable-container h1 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.group-selector {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.group-selector label {
+    margin-right: 10px;
+    font-weight: 500;
+}
+
+.group-selector select {
+    padding: 8px 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.timetable-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 15px;
+    overflow-x: auto;
+}
+
+.timetable-day {
+    background: white;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    min-width: 200px;
+}
+
+.timetable-day h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.lessons-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lesson-card {
+    padding: 10px;
+    background-color: var(--light-color);
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.lesson-number {
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.lesson-name {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.lesson-teacher {
+    color: var(--gray-color);
+    font-size: 12px;
+}
+
+.lesson-room {
+    color: var(--gray-color);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.no-lessons {
+    text-align: center;
+    color: var(--gray-color);
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .timetable-grid {
+        grid-template-columns: repeat(7, minmax(250px, 1fr));
+    }
+}
